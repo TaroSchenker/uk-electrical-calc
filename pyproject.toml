@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uk-electrical-calc"
+version = "1.0.0"
+description = "Zero-dependency SI/IEC electrical engineering physics calculator library and CLI (Ohm's law, 1-phase/3-phase power, power factor correction, ring continuity, conduit fill, EV charging, and caller-supplied voltage drop & adiabatic math)."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [
+  {name = "London Electrical Distributors (Known by One, LLC)", email = "contact@londonelectricaldistributors.co.uk"}
+]
+keywords = ["electrical", "engineering", "physics", "ohms-law", "three-phase", "power-factor", "voltage-drop", "conduit-fill", "adiabatic", "cli"]
+classifiers = [
+  "Development Status :: 5 - Production/Stable",
+  "Intended Audience :: Science/Research",
+  "Intended Audience :: Developers",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Scientific/Engineering :: Physics",
+]
+
+[project.urls]
+Homepage = "https://londonelectricaldistributors.co.uk/"
+Documentation = "https://londonelectricaldistributors.co.uk/methodology"
+Tools = "https://londonelectricaldistributors.co.uk/tools"
+Repository = "https://github.com/TaroSchenker/uk-electrical-calc"
+Issues = "https://github.com/TaroSchenker/uk-electrical-calc/issues"
+
+[project.scripts]
+uk-electrical-calc = "uk_electrical_calc.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
